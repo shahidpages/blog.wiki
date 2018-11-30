@@ -1,5 +1,6 @@
 # Azure Networking Components
 
+![](https://msdnshared.blob.core.windows.net/media/TNBlogsFS/prod.evol.blogs.technet.com/CommunityServer.Blogs.Components.WeblogFiles/00/00/00/94/09/metablogapi/image_thumb_5502A3BB.png)
 ***
 	
 ## Virtual Networks(vNet)
@@ -45,8 +46,11 @@ NSG rule applied on subnet causes the rule to be applied on all VMS within that 
 
 ## Regional Virtual Networks (RVN)
 -Vnets are bound to subscriptions and multiple subscriptions cannot use the same Vnet.
+
 -All new vnets are RVNs, meaning they can span a complete Azure region or a DC.
--For communication between different subscriptions, we need to either create separate vnets in each subscription and then use S2S or expressroute to connect them.Legacy implementation of virtual networks, were restricted to a single affinity group,allowing you to co-locate virtual networks, storage accounts, and services in the physical proximity to each other within the same area of a single datacenter.
+
+-For communication between different subscriptions, we need to either create separate vnets in each subscription and then use S2S or expressroute to connect them.
+![Virtual Network](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=imgres&cd=&cad=rja&uact=8&ved=2ahUKEwjNgZvTx_veAhXJTLwKHc-4BmsQjRx6BAgBEAU&url=https%3A%2F%2Fartofshell.com%2F2016%2F06%2Fprovision-azure-virtual-network-vnet-powershell%2F&psig=AOvVaw3wVXas31civW-8cJHowKB0&ust=1543648139456335)Legacy implementation of virtual networks, were restricted to a single affinity group,allowing you to co-locate virtual networks, storage accounts, and services in the physical proximity to each other within the same area of a single datacenter.
 
 ## Cross-premises network connectivity
 Possible to extend on-premises networks to cloud.
